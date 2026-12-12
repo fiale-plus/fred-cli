@@ -208,7 +208,9 @@ FRED_API_KEY=your-key npm run test:integration
 
 This is an **unofficial**, **community-maintained** tool. It is **not affiliated with, endorsed by, or connected to the Federal Reserve Bank of St. Louis**, the Federal Reserve System, or any government entity.
 
-This tool accesses the publicly available [FRED API](https://fred.stlouisfed.org/docs/api/fred/). FRED is a registered trademark of the Federal Reserve Bank of St. Louis.
+This tool accesses the publicly available [FRED API](https://fred.stlouisfed.org/docs/api/fred/). FRED is a registered trademark of the Federal Reserve Bank of St. Louis. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.
+
+Users must comply with the [FRED API Terms of Use](https://fred.stlouisfed.org/legal/), including source attribution, bulk-caching limits, and FRED's restrictions on using FRED data to train AI/LLM models.
 
 Data retrieved through this tool is sourced from FRED and is provided for informational purposes only. It should not be used as the sole basis for financial decisions. Always verify data against official sources.
 
